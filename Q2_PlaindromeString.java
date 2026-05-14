@@ -1,8 +1,5 @@
 // Q2 Check the given string is plaindrome or not ?
 
-
-import java.util.*;
-
 public class Q2_PlaindromeString {
     public static void main(String[] args) {
         String str = "Naman";
@@ -25,5 +22,6 @@ public class Q2_PlaindromeString {
         } else {
             System.out.println("The given string is not plaindrom");
         }
+    
     }
 }
